@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 210 20% 97%;
+    --foreground: 213 60% 17%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 213 60% 17%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 213 60% 17%;
+
+    --primary: 213 97% 17%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 210 20% 93%;
+    --secondary-foreground: 213 60% 17%;
+
+    --muted: 210 15% 93%;
+    --muted-foreground: 213 10% 45%;
+
+    --accent: 43 82% 39%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 210 15% 88%;
+    --input: 210 15% 88%;
+    --ring: 213 97% 17%;
+
+    --radius: 0.5rem;
+
+    --gold: 43 82% 39%;
+    --gold-light: 43 70% 55%;
+    --gold-foreground: 0 0% 100%;
+    --navy: 213 97% 17%;
+    --navy-light: 213 60% 30%;
+    --navy-dark: 213 97% 10%;
+
+    --sidebar-background: 213 97% 17%;
+    --sidebar-foreground: 0 0% 100%;
+    --sidebar-primary: 43 82% 39%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 213 60% 25%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 213 60% 25%;
+    --sidebar-ring: 43 82% 39%;
+  }
+
+  .dark {
+    --background: 213 97% 7%;
+    --foreground: 210 20% 95%;
+    --card: 213 60% 12%;
+    --card-foreground: 210 20% 95%;
+    --popover: 213 60% 12%;
+    --popover-foreground: 210 20% 95%;
+    --primary: 43 82% 39%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 213 60% 17%;
+    --secondary-foreground: 210 20% 95%;
+    --muted: 213 40% 20%;
+    --muted-foreground: 210 15% 60%;
+    --accent: 43 82% 39%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 62% 30%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 213 40% 20%;
+    --input: 213 40% 20%;
+    --ring: 43 82% 39%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  html {
+    direction: rtl;
+    font-family: 'Cairo', sans-serif;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+@layer components {
+  .gold-gradient {
+    background: linear-gradient(135deg, hsl(43 82% 39%), hsl(43 70% 55%));
+  }
+  .navy-gradient {
+    background: linear-gradient(135deg, hsl(213 97% 17%), hsl(213 97% 10%));
+  }
+  .gold-text {
+    color: hsl(43 82% 39%);
+  }
+  .card-hover-zoom {
+    @apply overflow-hidden;
+  }
+  .card-hover-zoom img {
+    @apply transition-transform duration-700 ease-out;
+  }
+  .card-hover-zoom:hover img {
+    @apply scale-110;
+  }
+}
